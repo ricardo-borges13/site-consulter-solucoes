@@ -1,7 +1,7 @@
 {
-  "name": "grupo-jpm",
+  "name": "consulter-solucoes",
   "private": true,
-  "version": "2.4",
+  "version": "1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
